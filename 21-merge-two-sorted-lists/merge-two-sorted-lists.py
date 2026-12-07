@@ -27,7 +27,6 @@ class Solution:
                     list2=list2.next
                     ptr=ptr.next
                 
-
             if list2 is None:
                 while list1 is not None:
                     ptr.next=ListNode(list1.val)
