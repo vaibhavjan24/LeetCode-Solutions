@@ -14,6 +14,5 @@ class Solution:
                     cur=cur.next
                 else:
                     prev=prev.next
-                    cur=cur.next
-        
+                    cur=cur.next 
         return head
