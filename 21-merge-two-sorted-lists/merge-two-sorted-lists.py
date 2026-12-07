@@ -18,18 +18,15 @@ class Solution:
             ptr=newHead
 
             while list1 is not None and list2 is not None:
-                if list1.val<list2.val:
+                if list1.val<list2.val or list1.val==list2.val:
                     ptr.next=ListNode(list1.val)
                     list1=list1.next
                     ptr=ptr.next
-                elif list1.val>list2.val:
+                else:
                     ptr.next=ListNode(list2.val)
                     list2=list2.next
                     ptr=ptr.next
-                else:
-                    ptr.next=ListNode(list1.val)
-                    list1=list1.next
-                    ptr=ptr.next
+                
 
             if list2 is None:
                 while list1 is not None:
