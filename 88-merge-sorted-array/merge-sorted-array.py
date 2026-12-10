@@ -26,4 +26,3 @@ class Solution:
                 arr.append(nums1[k])                
         for i in range(len(arr)):
             nums1[i]=arr[i]
-        return nums1
